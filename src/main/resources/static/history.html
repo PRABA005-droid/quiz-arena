@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Player History — Quiz Arena</title>
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/history.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html" class="brand"><span class="glow-dot"></span> QUIZ ARENA</a>
+  <a href="index.html" class="btn btn-secondary btn-sm">HOME</a>
+</div>
+
+<main class="container">
+  <h1 class="page-title">📜 Quiz History</h1>
+  <p class="page-subtitle" id="playerLabel"></p>
+
+  <div class="loading-screen active" id="loadingScreen">
+    <div class="spinner"></div>
+    <div class="loading-text">Loading your history…</div>
+  </div>
+
+  <div id="errorContainer"></div>
+
+  <div class="history-list" id="historyList" style="display:none;"></div>
+
+  <div class="empty-screen" id="emptyHistory" style="display:none;">
+    <div class="error-icon">🕹️</div>
+    <h2>No attempts yet</h2>
+    <p>Play a quiz to start building your history.</p>
+    <a href="player.html" class="btn btn-primary">PLAY NOW</a>
+  </div>
+
+  <div class="empty-screen" id="noPlayerScreen" style="display:none;">
+    <div class="error-icon">👤</div>
+    <h2>No player found</h2>
+    <p>Play a quiz first so we know whose history to show.</p>
+    <a href="player.html" class="btn btn-primary">PLAY NOW</a>
+  </div>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/api.js"></script>
+<script src="js/history.js"></script>
+</body>
+</html>

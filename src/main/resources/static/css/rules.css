@@ -1,0 +1,80 @@
+/* ============================================================
+   QUIZ ARENA — RULES PAGE
+   Simple student-project styling
+   ============================================================ */
+
+.container.narrow {
+  max-width: 560px;
+
+  padding-top: 30px;
+}
+
+/* ---------- Steps ---------- */
+
+.step-indicator {
+  display: flex;
+
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+
+  font-size: 0.75rem;
+
+  color: var(--text-muted);
+}
+
+.step.active {
+  color: var(--accent);
+
+  font-weight: 600;
+}
+
+/* ---------- Page heading ---------- */
+
+.page-title {
+  font-size: 1.6rem;
+
+  font-weight: 700;
+
+  margin-bottom: 20px;
+}
+
+/* ---------- Rules ---------- */
+
+.rules-list {
+  list-style: none;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  margin-bottom: 26px;
+}
+
+.rules-list li {
+  display: flex;
+
+  align-items: flex-start;
+
+  gap: 12px;
+
+  color: var(--text-secondary);
+
+  font-size: 0.95rem;
+
+  line-height: 1.5;
+
+  background: var(--bg-secondary);
+
+  border: 1px solid var(--border-subtle);
+
+  border-radius: 4px;
+
+  padding: 12px 14px;
+}
+
+.rule-icon {
+  font-size: 1.1rem;
+}

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Player Setup — Quiz Arena</title>
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/player.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html" class="brand"><span class="glow-dot"></span> QUIZ ARENA</a>
+</div>
+
+<main class="container narrow">
+  <div class="step-indicator">
+    <span class="step active">1. Setup</span>
+    <span class="step">2. Mode</span>
+    <span class="step">3. Rules</span>
+    <span class="step">4. Play</span>
+  </div>
+
+  <div class="card fade-in" id="formCard">
+    <h1 class="page-title">Enter the Arena</h1>
+    <p class="page-subtitle">Tell us who's playing before we throw the questions at you.</p>
+
+    <form id="playerForm" novalidate>
+      <div class="field" id="nameField">
+        <label for="playerName">Player Name</label>
+        <input type="text" id="playerName" placeholder="Enter your name" autocomplete="off">
+        <div class="error-text">Player name is required.</div>
+      </div>
+
+      <div class="field">
+        <label for="playerEmail">Email (optional)</label>
+        <input type="email" id="playerEmail" placeholder="you@example.com" autocomplete="off">
+      </div>
+
+      <div class="field">
+        <label for="category">Category</label>
+        <select id="category">
+          <option value="All">All Categories</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="difficulty">Difficulty</label>
+        <select id="difficulty">
+          <option value="All">Any Difficulty</option>
+          <option value="Easy">Easy</option>
+          <option value="Medium">Medium</option>
+          <option value="Hard">Hard</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn btn-primary btn-block" id="continueBtn">CONTINUE →</button>
+    </form>
+  </div>
+
+  <div class="loading-screen" id="loadingScreen">
+    <div class="spinner"></div>
+    <div class="loading-text">Loading categories…</div>
+  </div>
+
+  <div id="errorContainer"></div>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/api.js"></script>
+<script src="js/player.js"></script>
+</body>
+</html>

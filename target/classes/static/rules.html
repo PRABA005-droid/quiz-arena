@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rules — Quiz Arena</title>
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/rules.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html" class="brand"><span class="glow-dot"></span> QUIZ ARENA</a>
+</div>
+
+<main class="container narrow">
+  <div class="step-indicator">
+    <span class="step">1. Setup</span>
+    <span class="step">2. Mode</span>
+    <span class="step active">3. Rules</span>
+    <span class="step">4. Play</span>
+  </div>
+
+  <div class="card fade-in">
+    <h1 class="page-title">📜 Rules of the Arena</h1>
+
+    <ul class="rules-list">
+      <li><span class="rule-icon">🔤</span> Each question has four options — only one is correct.</li>
+      <li><span class="rule-icon">✅</span> Correct answers increase your score.</li>
+      <li><span class="rule-icon">🔥</span> Wrong answers reset your streak to zero.</li>
+      <li><span class="rule-icon">⚡</span> Faster answers earn bonus points — up to +50.</li>
+      <li><span class="rule-icon">⏳</span> Running out of time counts as an incorrect answer.</li>
+      <li><span class="rule-icon">🏆</span> Your final score is added to the global leaderboard.</li>
+    </ul>
+
+    <button class="btn btn-primary btn-block" id="readyBtn">I'M READY →</button>
+  </div>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/rules.js"></script>
+</body>
+</html>

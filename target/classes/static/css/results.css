@@ -1,0 +1,114 @@
+/* ============================================================
+   QUIZ ARENA — RESULTS PAGE
+   Simple student-project styling
+   ============================================================ */
+
+.container.narrow {
+  max-width: 480px;
+  padding-top: 40px;
+}
+
+/* ---------- Results heading ---------- */
+
+.results-headline h1 {
+  text-align: center;
+
+  font-size: 1.5rem;
+
+  font-weight: 700;
+
+  margin-bottom: 24px;
+}
+
+/* ---------- Score ---------- */
+
+.score-circle {
+  width: 180px;
+  height: 180px;
+
+  margin: 0 auto 18px;
+
+  border-radius: 50%;
+
+  background: var(--bg-secondary);
+
+  border: 4px solid var(--accent);
+
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  justify-content: center;
+}
+
+.score-number {
+  font-size: 2.5rem;
+
+  font-weight: 700;
+}
+
+.score-label {
+  font-size: 0.75rem;
+
+  color: var(--text-secondary);
+
+  margin-top: 4px;
+}
+
+/* ---------- Result message ---------- */
+
+.results-verdict {
+  text-align: center;
+
+  font-weight: 600;
+
+  color: var(--warning);
+
+  margin-bottom: 22px;
+
+  font-size: 1rem;
+}
+
+/* ---------- Statistics ---------- */
+
+.results-stats {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 8px;
+
+  margin-bottom: 26px;
+}
+
+.stat-row {
+  display: flex;
+
+  justify-content: space-between;
+
+  padding: 11px 14px;
+
+  background: var(--bg-secondary);
+
+  border: 1px solid var(--border-subtle);
+
+  border-radius: 4px;
+
+  font-size: 0.9rem;
+}
+
+.stat-row span {
+  color: var(--text-secondary);
+}
+
+/* ---------- Buttons ---------- */
+
+.results-actions {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+}

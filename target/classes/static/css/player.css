@@ -1,0 +1,43 @@
+/* ============================================================
+   QUIZ ARENA — PLAYER SETUP PAGE
+   Simple student-project styling
+   ============================================================ */
+
+.container.narrow {
+  max-width: 520px;
+  padding-top: 30px;
+}
+
+.step-indicator {
+  display: flex;
+  justify-content: space-between;
+
+  margin-bottom: 20px;
+
+  font-size: 0.75rem;
+
+  color: var(--text-muted);
+
+  letter-spacing: 0.02em;
+}
+
+.step.active {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.page-title {
+  font-size: 1.6rem;
+
+  font-weight: 700;
+
+  margin-bottom: 6px;
+}
+
+.page-subtitle {
+  color: var(--text-secondary);
+
+  margin-bottom: 24px;
+
+  font-size: 0.9rem;
+}

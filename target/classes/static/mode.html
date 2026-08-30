@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Select Game Mode — Quiz Arena</title>
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/mode.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html" class="brand"><span class="glow-dot"></span> QUIZ ARENA</a>
+</div>
+
+<main class="container">
+  <div class="step-indicator">
+    <span class="step">1. Setup</span>
+    <span class="step active">2. Mode</span>
+    <span class="step">3. Rules</span>
+    <span class="step">4. Play</span>
+  </div>
+
+  <h1 class="page-title">Choose Your Game Mode</h1>
+  <p class="page-subtitle">Each mode changes the pace and pressure. Pick your battle.</p>
+
+  <div class="mode-grid" id="modeGrid">
+    <div class="mode-card" data-mode="quick" data-questions="10" data-time="15">
+      <div class="mode-icon">⚡</div>
+      <h3>Quick Play</h3>
+      <p class="mode-desc">A balanced 10-question sprint through your chosen category.</p>
+      <div class="mode-meta">
+        <span>10 Questions</span>
+        <span>15s / question</span>
+      </div>
+      <button class="btn btn-secondary btn-block select-mode-btn">SELECT</button>
+    </div>
+
+    <div class="mode-card" data-mode="time" data-questions="10" data-time="10">
+      <div class="mode-icon">⏱️</div>
+      <h3>Time Attack</h3>
+      <p class="mode-desc">Only 10 seconds per question. Answer fast or lose it.</p>
+      <div class="mode-meta">
+        <span>10 Questions</span>
+        <span>10s / question</span>
+      </div>
+      <button class="btn btn-secondary btn-block select-mode-btn">SELECT</button>
+    </div>
+
+    <div class="mode-card" data-mode="practice" data-questions="10" data-time="30">
+      <div class="mode-icon">🧘</div>
+      <h3>Practice</h3>
+      <p class="mode-desc">Relaxed pace with a generous timer. Great for learning.</p>
+      <div class="mode-meta">
+        <span>10 Questions</span>
+        <span>30s / question</span>
+      </div>
+      <button class="btn btn-secondary btn-block select-mode-btn">SELECT</button>
+    </div>
+  </div>
+
+  <div class="mode-actions">
+    <button class="btn btn-primary btn-block" id="continueBtn" disabled>CONTINUE →</button>
+  </div>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/mode.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Results — Quiz Arena</title>
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/results.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html" class="brand"><span class="glow-dot"></span> QUIZ ARENA</a>
+</div>
+
+<main class="container narrow">
+
+  <div class="loading-screen active" id="loadingScreen">
+    <div class="spinner"></div>
+    <div class="loading-text">Tallying your score…</div>
+  </div>
+
+  <div id="errorContainer"></div>
+
+  <div class="results-card card fade-in" id="resultsCard" style="display:none;">
+    <div class="results-headline">
+      <h1>QUIZ COMPLETE!</h1>
+    </div>
+
+    <div class="score-circle">
+      <span class="score-number" id="scoreNumber">0</span>
+      <span class="score-label">FINAL SCORE</span>
+    </div>
+
+    <div class="results-verdict" id="resultsVerdict">🏆 GREAT JOB!</div>
+
+    <div class="results-stats">
+      <div class="stat-row"><span>Correct Answers</span><b id="statCorrect">0</b></div>
+      <div class="stat-row"><span>Wrong Answers</span><b id="statWrong">0</b></div>
+      <div class="stat-row"><span>Accuracy</span><b id="statAccuracy">0%</b></div>
+      <div class="stat-row"><span>Best Streak</span><b id="statStreak">0</b></div>
+      <div class="stat-row"><span>Time Taken</span><b id="statTime">00:00</b></div>
+    </div>
+
+    <div class="results-actions">
+      <a href="mode.html" class="btn btn-primary btn-block">PLAY AGAIN</a>
+      <a href="leaderboard.html" class="btn btn-secondary btn-block">LEADERBOARD</a>
+      <a href="index.html" class="btn btn-secondary btn-block">HOME</a>
+    </div>
+  </div>
+
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/api.js"></script>
+<script src="js/results.js"></script>
+</body>
+</html>

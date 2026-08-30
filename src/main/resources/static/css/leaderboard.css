@@ -1,0 +1,173 @@
+/* ============================================================
+   QUIZ ARENA — LEADERBOARD
+   Simple student-project styling
+   ============================================================ */
+
+.page-title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin: 10px 0 20px;
+}
+
+.btn-sm {
+  padding: 7px 14px;
+  font-size: 0.85rem;
+}
+
+/* ---------- Filters ---------- */
+
+.filter-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.filter-btn {
+  padding: 8px 15px;
+
+  border-radius: 5px;
+
+  border: 1px solid var(--border-subtle);
+
+  background: #ffffff;
+
+  color: var(--text-secondary);
+
+  cursor: pointer;
+
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.filter-btn:hover {
+  background: #f1f3f5;
+}
+
+.filter-btn.active {
+  background: var(--accent);
+  color: #ffffff;
+
+  border-color: var(--accent);
+}
+
+/* ---------- Leaderboard ---------- */
+
+.leaderboard-table {
+  background: var(--bg-card);
+
+  border: 1px solid var(--border-subtle);
+
+  border-radius: 6px;
+
+  overflow: hidden;
+}
+
+.lb-header,
+.lb-row {
+  display: grid;
+
+  grid-template-columns: 70px 1.6fr 1fr 1fr 1.2fr;
+
+  align-items: center;
+
+  padding: 13px 18px;
+
+  gap: 8px;
+}
+
+.lb-header {
+  font-size: 0.72rem;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.03em;
+
+  color: var(--text-muted);
+
+  background: #f5f6f7;
+
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.lb-row {
+  border-bottom: 1px solid var(--border-subtle);
+
+  font-size: 0.9rem;
+}
+
+.lb-row:last-child {
+  border-bottom: none;
+}
+
+.lb-row:hover {
+  background: var(--bg-card-hover);
+}
+
+/* ---------- Current player ---------- */
+
+.lb-row.current-player {
+  background: #eef4f9;
+
+  border-left: 3px solid var(--accent);
+}
+
+/* ---------- Rank ---------- */
+
+.lb-rank {
+  font-weight: 700;
+}
+
+.lb-rank.rank-1 {
+  color: #b8860b;
+}
+
+.lb-rank.rank-2 {
+  color: #777777;
+}
+
+.lb-rank.rank-3 {
+  color: #a0522d;
+}
+
+/* ---------- Score ---------- */
+
+.lb-score {
+  font-weight: 700;
+
+  color: var(--accent);
+}
+
+/* ---------- Empty state ---------- */
+
+.empty-screen {
+  display: flex;
+
+  flex-direction: column;
+
+  align-items: center;
+
+  gap: 12px;
+
+  text-align: center;
+
+  padding: 50px 20px;
+}
+
+.empty-screen .error-icon {
+  font-size: 2.5rem;
+}
+
+/* ---------- Mobile ---------- */
+
+@media (max-width: 640px) {
+
+  .lb-header span:nth-child(5),
+  .lb-row span:nth-child(5) {
+    display: none;
+  }
+
+  .lb-header,
+  .lb-row {
+    grid-template-columns: 50px 1.4fr 1fr 1fr;
+  }
+}

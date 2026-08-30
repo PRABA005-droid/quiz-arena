@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaderboard — Quiz Arena</title>
+<link rel="stylesheet" href="css/common.css">
+<link rel="stylesheet" href="css/leaderboard.css">
+</head>
+<body>
+
+<div class="topbar">
+  <a href="index.html" class="brand"><span class="glow-dot"></span> QUIZ ARENA</a>
+  <a href="index.html" class="btn btn-secondary btn-sm">HOME</a>
+</div>
+
+<main class="container">
+  <h1 class="page-title">🏆 Global Leaderboard</h1>
+
+  <div class="filter-row">
+    <button class="filter-btn active" data-range="all">All Time</button>
+    <button class="filter-btn" data-range="week">This Week</button>
+    <button class="filter-btn" data-range="today">Today</button>
+  </div>
+
+  <div class="loading-screen active" id="loadingScreen">
+    <div class="spinner"></div>
+    <div class="loading-text">Loading rankings…</div>
+  </div>
+
+  <div id="errorContainer"></div>
+
+  <div class="leaderboard-table" id="leaderboardTable" style="display:none;">
+    <div class="lb-header">
+      <span>Rank</span>
+      <span>Player</span>
+      <span>Score</span>
+      <span>Accuracy</span>
+      <span>Date</span>
+    </div>
+    <div id="lbRows"></div>
+  </div>
+
+  <div class="empty-screen" id="emptyLb" style="display:none;">
+    <div class="error-icon">🎯</div>
+    <h2>No results yet</h2>
+    <p>Be the first to play and claim the top spot.</p>
+    <a href="player.html" class="btn btn-primary">PLAY NOW</a>
+  </div>
+</main>
+
+<script src="js/common.js"></script>
+<script src="js/api.js"></script>
+<script src="js/leaderboard.js"></script>
+</body>
+</html>
